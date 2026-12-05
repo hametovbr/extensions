@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/hametovbr/extensions/repo/index.min.json
 
 | Расширение | Версия | versionCode | Пакет |
 |---|---|---|---|
-| HenChan | 1.6.108 | 106108 | `eu.kanade.tachiyomi.extension.ru.henchan` |
+| HenChan | 1.6.109 | 106109 | `eu.kanade.tachiyomi.extension.ru.henchan` |
 | MultiManga | 1.6.7 | 106007 | `eu.kanade.tachiyomi.extension.ru.multimanga` |
 
 - Исходники: https://github.com/hametovbr/extensions-source

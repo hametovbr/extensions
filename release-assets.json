@@ -1,12 +1,12 @@
 {
   "eu.kanade.tachiyomi.extension.ru.henchan": {
     "apk": {
-      "name": "tachiyomi-ru.henchan-v1.6.108.apk",
-      "sha256": "deb556da3f9cfef4c70f24c277af391a4e8077cbfaf3cd3b698588b2e21708a2"
+      "name": "tachiyomi-ru.henchan-v1.6.109.apk",
+      "sha256": "13b7ee24481d489fba0294a122a0091801c92869d6f466105e351288f74fd903"
     },
     "jar": {
-      "name": "tachiyomi-ru.henchan-v1.6.108.jar",
-      "sha256": "d12e511f2f41ea5b834dd47ca7dcc49473f28b2c0e48ad1a05f5644e4eef6207"
+      "name": "tachiyomi-ru.henchan-v1.6.109.jar",
+      "sha256": "f8a8b5dce1da22170da44f7d5549c3695d062fe0d3cfcdc3343572d8d8267239"
     }
   },
   "eu.kanade.tachiyomi.extension.ru.multimanga": {
