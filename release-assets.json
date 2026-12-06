@@ -1,22 +1,22 @@
 {
   "eu.kanade.tachiyomi.extension.ru.henchan": {
     "apk": {
-      "name": "tachiyomi-ru.henchan-v1.6.109.apk",
-      "sha256": "13b7ee24481d489fba0294a122a0091801c92869d6f466105e351288f74fd903"
+      "name": "tachiyomi-ru.henchan-v1.6.110.apk",
+      "sha256": "b3d7752f1826e57550ffff4c4e4758f8bee2d099bc4b784045699d4bc75e3841"
     },
     "jar": {
-      "name": "tachiyomi-ru.henchan-v1.6.109.jar",
-      "sha256": "f8a8b5dce1da22170da44f7d5549c3695d062fe0d3cfcdc3343572d8d8267239"
+      "name": "tachiyomi-ru.henchan-v1.6.110.jar",
+      "sha256": "6359dee3d56f5019cba70946df6285da193884e4e185aaf6f8f026c2b2e78c51"
     }
   },
   "eu.kanade.tachiyomi.extension.ru.multimanga": {
     "apk": {
-      "name": "tachiyomi-ru.multimanga-v1.6.7.apk",
-      "sha256": "ee0f5c5124e270ff5dba0445e63e7bbbc9135f8ff4b7bb20517c7a648184772b"
+      "name": "tachiyomi-ru.multimanga-v1.6.8.apk",
+      "sha256": "6f1ec1ab3c359c435223d0464cb71aefacfb2130083af97479fbe6dbeb7f7910"
     },
     "jar": {
-      "name": "tachiyomi-ru.multimanga-v1.6.7.jar",
-      "sha256": "39edccbd41679a16269051f46c317e9ff359c1d3f4be9ae6d7f4c4713d0a7969"
+      "name": "tachiyomi-ru.multimanga-v1.6.8.jar",
+      "sha256": "a818abc261c0f9c6bf764826e6c4ace549e493206988f4cce9d700c1cdb5116a"
     }
   }
 }
